@@ -1,27 +1,79 @@
-# Hi there, I'm dom587316 👋
-### AI Engineer | Deep Learning Researcher | LLM Enthusiast
+# 🐣 Đỗ Hoàng Minh (dom587316)
 
-<p align="left">
- <img src="https://komarev.com/ghpvc/?username=dom587316&label=Profile%20views&color=0e75b6&style=flat" alt="dom587316" />
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Do%20Hoang%20Minh&fontSize=40&animation=twinkling&theme=dark" width="100%" />
 </p>
 
-- 🔭 I’m currently working on **AI & Machine Learning Projects**
-- 🌱 I’m currently learning **Generative AI & MLOps**
-- 👯 I’m looking to collaborate on **Open Source AI Projects**
-- 💬 Ask me about **PyTorch, Transformers, and Model Optimization**
+- 👋 Hi, I'm **Đỗ Hoàng Minh** (he/him)
+- 🎓 Student at **Vietnam National University, Hanoi** (VNU - UET)
+- 🏠 Based in **Hanoi, Vietnam**
+- 💼 Aspiring **AI Engineer & Deep Learning Researcher**
+- ❤️ Interested in **Computer Vision, MLOps, LLMs, and High-Performance Inference**
+- 💥 PyTorch | FastAPI | Docker | Qdrant
+
+---
+
+### 🚀 Featured Projects
+
+#### 🚗 [VN PlateAI — Vietnam License Plate Recognition System](https://github.com/dom587316/BTL_AI_GROUP_5)
+*An end-to-end, high-performance license plate recognition system utilizing a layered microservices architecture.*
+- **High-Performance AI:** Custom-trained **YOLOv5n/s** models for license plate detection and character recognition (OCR) achieving **94.69% accuracy** on a 471-sample dataset.
+- **Microservice Architecture:** Packaged with **9 Docker containers** including FastAPI, React Frontend, Redis Queue, RQ Worker, PostgreSQL, MinIO, Qdrant Vector DB, Prometheus, and Grafana.
+- **Fuzzy Search Integration:** Leverages **Qdrant Vector DB** to provide similar plate suggestions when OCR has minor character recognition errors.
+- **Low Latency & Scalability:** Designed an async background queue using Redis/RQ. Transitioned to a Warm Cache SimpleWorker strategy reducing inference latency to **100-200ms**.
+- **Real-Time Stream Optimization:** Implemented a **FrameTracker** (IoU & Centroid tracking) at the backend to bypass redundant OCR calls for stationary vehicles, saving 90% CPU/GPU resources.
+- **Full Observability:** Custom Prometheus metrics monitored through Grafana dashboards tracking queue depth, inference latency, and API requests.
+
+#### 🐭 [Micromouse Simulator](https://github.com/dom587316/Micromouse)
+*An interactive simulation of a Micromouse robot solving a maze using classic algorithms.*
+- **Algorithm Design:** Implementations of classic **Floodfill Algorithm** for maze solving.
+- **Hardware Integration:** Arduino implementation to run on real Micromouse physical robots.
+
+---
 
 ### 🛠 Tech Stack
-- **Languages:** ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![SQL](https://img.shields.io/badge/sql-%2300599C.svg?style=for-the-badge&logo=mysql&logoColor=white)
-- **AI/ML:** ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![HuggingFace](https://img.shields.io/badge/%F0%9F%A4%97-Hugging%20Face-orange?style=for-the-badge) ![JAX](https://img.shields.io/badge/JAX-000000.svg?style=for-the-badge&logo=jax&logoColor=white)
-- **Tools:** ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![MLflow](https://img.shields.io/badge/mlflow-%230194E2.svg?style=for-the-badge&logo=mlflow&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
 
-### 📈 GitHub Stats
+###### I code with
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=dom587316&show_icons=true&theme=radical" alt="dom587316's GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dom587316&layout=compact&theme=radical" alt="Top Langs" />
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=python,cpp,c,bash,postgres,mysql,sqlite,redis,mongodb" />
+  </a>
 </p>
 
-### 🔗 Connect with me
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-profile)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white)](https://your-portfolio-link.com)
-[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=Kaggle&logoColor=white)](https://kaggle.com/your-profile)
+###### I'm also familiar with
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,docker,kubernetes,nginx,prometheus,grafana,githubactions,gcp,aws" />
+  </a>
+</p>
+
+---
+
+### 📮 Contact & Socials
+
+- 📧 Email: [24022399@vnu.edu.vn](mailto:24022399@vnu.edu.vn)
+- 💼 LinkedIn: [Đỗ Hoàng Minh](https://linkedin.com/in/your-profile)
+- 📊 Kaggle: [dom587316](https://kaggle.com/your-profile)
+
+---
+
+### 📈 Contribution Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dom587316&theme=react-dark&bg_color=0d1117&color=38bdf8&line=38bdf8&point=ffffff&area=true&hide_border=true" alt="dom587316's Activity Graph" width="100%" />
+</p>
+
+---
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=dom587316&show_icons=true&theme=tokyonight&count_private=true&cache_seconds=60" alt="dom587316's GitHub stats" height="180px" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=dom587316&layout=compact&theme=tokyonight&cache_seconds=60" alt="Top Langs" height="180px" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=dom587316&theme=tokyonight&hide_border=true" alt="Streak Stats" />
+</p>
+
+
