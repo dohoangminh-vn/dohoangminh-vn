@@ -7,6 +7,7 @@
 - 👋 Hi, I'm **Đỗ Hoàng Minh** (he/him)
 - 🎓 Student at **Vietnam National University, Hanoi** (VNU - UET)
 - 🏠 Based in **Hanoi, Vietnam**
+- 📍 Hometown: **Lý Nhân, Hà Nam, Vietnam**
 - 💼 Aspiring **AI Engineer & Deep Learning Researcher**
 - ❤️ Interested in **Computer Vision, MLOps, LLMs, and High-Performance Inference**
 - 💥 PyTorch | FastAPI | Docker | Qdrant
