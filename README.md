@@ -18,6 +18,7 @@
 </p>
 
 <p align="center">
+  <a href="./CV_Do_Hoang_Minh.md"><img src="https://img.shields.io/badge/Resume-View%20Full%20CV-FF5722?style=for-the-badge&logo=todoist&logoColor=white" /></a>
   <img src="https://komarev.com/ghpvc/?username=dom587316&label=Profile%20Views&color=38bdf8&style=for-the-badge" alt="dom587316 views" />
 </p>
 
