@@ -62,7 +62,7 @@ Primary Focus: Computer Vision, Industrial AI / AOI, MLOps, LLMs & High-Performa
       <p><b><a href="https://hyundaijumpschool.vn/">Hyundai Jump School Vietnam (HJS07)</a></b></p>
       <ul>
         <li><b>Youth Leadership Program:</b> Participated in Batch 7 (HJS07) organized by Hyundai Motor Group & VNU to cultivate career leadership and social contribution skills.</li>
-        <li><b>Educational Volunteering:</b> Serving as a dedicated educational mentor at <b>Hanoi Specialized School for Deaf Children</b> (<i>Trường PTCSX Dạy trẻ Câm Điếc Hà Nội - Phường Thanh Xuân</i>).</li>
+        <li><b>Educational Volunteering:</b> Serving as a dedicated educational mentor at <b>Hanoi Specialized School for Deaf Children</b> (<i>Trường PTCSDL Dạy trẻ Câm Điếc Hà Nội - Phường Thanh Xuân</i>).</li>
       </ul>
       <p>
         <img src="https://img.shields.io/badge/Leadership-002C6C?style=flat-square&logo=hyundai&logoColor=white" />
@@ -141,7 +141,7 @@ Primary Focus: Computer Vision, Industrial AI / AOI, MLOps, LLMs & High-Performa
   <a href="https://github.com/dom587316">
     <img src="https://img.shields.io/badge/GitHub-dom587316-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="https://linkedin.com/in/dom587316">
+  <a href="https://www.linkedin.com/in/do-hoang-minh-uet/">
     <img src="https://img.shields.io/badge/LinkedIn-Do%20Hoang%20Minh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://kaggle.com/dom587316">
