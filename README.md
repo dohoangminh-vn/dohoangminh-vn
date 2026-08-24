@@ -1,5 +1,7 @@
+# 🐣 Đỗ Hoàng Minh (dom587316)
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=220&section=header&text=%C4%90%E1%BB%95%20Ho%C3%A0ng%20Minh&subtext=AI%20Engineer%20Intern%20%7C%20Computer%20Vision%20%7C%20VNU-UET&fontSize=38&subFontSize=16&fontAlignY=38&animation=twinkling&theme=tokyonight" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=200&section=header&text=Do%20Hoang%20Minh&subtext=AI%20Engineer%20Intern%20%7C%20Computer%20Vision%20%7C%20VNU-UET&fontSize=38&subFontSize=16&fontAlignY=38&animation=twinkling&theme=tokyonight" width="100%" />
 </p>
 
 <p align="center">
@@ -140,7 +142,7 @@ Primary Focus: Computer Vision, Industrial AI / AOI, MLOps, LLMs & High-Performa
     <img src="https://img.shields.io/badge/GitHub-dom587316-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <a href="https://linkedin.com/in/dom587316">
-    <img src="https://img.shields.io/badge/LinkedIn-Đỗ%20Hoàng%20Minh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-Do%20Hoang%20Minh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://kaggle.com/dom587316">
     <img src="https://img.shields.io/badge/Kaggle-dom587316-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" />
