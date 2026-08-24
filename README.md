@@ -1,95 +1,163 @@
-# 🐣 Đỗ Hoàng Minh (dom587316)
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Do%20Hoang%20Minh&fontSize=40&animation=twinkling&theme=dark" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=220&section=header&text=%C4%90%E1%BB%95%20Ho%C3%A0ng%20Minh&subtext=AI%20Engineer%20Intern%20%7C%20Computer%20Vision%20%7C%20VNU-UET&fontSize=38&subFontSize=16&fontAlignY=38&animation=twinkling&theme=tokyonight" width="100%" />
 </p>
 
-- 👋 Hi, I'm **Đỗ Hoàng Minh** (he/him)
-- 💼 **AI Engineer Intern** at **Meiko Automation** (*FQC Project*, **Aug 2026 – Present**)
-- 🤝 **Mentee & Volunteer Fellow** at **Hyundai Jump School Vietnam (HJS07)**
-- 🎓 **Artificial Intelligence Major** (Class **K69A-AI4**) at **VNU - UET** (*University of Engineering and Technology*)
-- 🏠 Based in **Hanoi, Vietnam** | 📍 Hometown: **Lý Nhân, Hà Nam, Vietnam**
-- ❤️ Interested in **Computer Vision, Industrial AI / AOI, MLOps, LLMs, and High-Performance Inference**
-- 💥 PyTorch | OpenCV | FastAPI | Docker | Qdrant
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=AI+Engineer+Intern+%40+Meiko+Automation+(FQC+Project);VNU-UET+K69A-AI4+%7C+Artificial+Intelligence;Mentee+%26+Volunteer+Fellow+%40+Hyundai+Jump+School+(HJS07);Computer+Vision+%7C+Industrial+AI+%7C+MLOps+%7C+High-Performance+Inference" alt="Typing SVG" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://meiko-auto.vn/"><img src="https://img.shields.io/badge/Work-AI%20Engineer%20Intern%20%40%20Meiko%20Automation-007ACC?style=for-the-badge&logo=openai&logoColor=white" /></a>
+  <a href="https://hyundaijumpschool.vn/"><img src="https://img.shields.io/badge/Fellowship-Hyundai%20Jump%20School%207th%20(HJS07)-002C6C?style=for-the-badge&logo=hyundai&logoColor=white" /></a>
+  <a href="https://uet.vnu.edu.vn/"><img src="https://img.shields.io/badge/Education-VNU--UET%20%7C%20K69A--AI4-38BDF8?style=for-the-badge&logo=google-scholar&logoColor=white" /></a>
+  <img src="https://img.shields.io/badge/Location-Hanoi%2C%20Vietnam-FF4500?style=for-the-badge&logo=google-maps&logoColor=white" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=dom587316&label=Profile%20Views&color=38bdf8&style=for-the-badge" alt="dom587316 views" />
+</p>
 
 ---
 
-### 🏢 Work Experience & Activities
+## 🙋‍♂️ About Me
 
-#### 🤖 AI Engineer Intern — [Meiko Automation](https://meiko-auto.vn/) *(Aug 2026 – Present)*
-*Focus: Computer Vision & Industrial AI for Manufacturing Quality Control*
-- **FQC (Final Quality Control) Project:** Developing and deploying automated optical inspection (AOI) and defect detection models for industrial manufacturing.
-- **Model Optimization & Pipeline:** Engineering deep learning models (defect classification / segmentation) optimized for real-time inspection and high accuracy in production environments.
+```yaml
+Name: Đỗ Hoàng Minh (dom587316)
+Current Role: AI Engineer Intern @ Meiko Automation
+Education: B.S. in Artificial Intelligence, VNU University of Engineering and Technology (VNU-UET, Class K69A-AI4)
+Fellowship: Mentee & Volunteer Fellow @ Hyundai Jump School Vietnam (HJS07)
+Location: Hanoi, Vietnam (Hometown: Lý Nhân, Hà Nam)
+Primary Focus: Computer Vision, Industrial AI / AOI, MLOps, LLMs & High-Performance Model Inference
+```
 
-#### 🤝 Mentee & Volunteer Fellow — [Hyundai Jump School Vietnam (HJS07)](https://hyundaijumpschool.vn//)
-*Hyundai Motor Group & VNU Youth Leadership & Educational Equality Program*
-- Participated in **Batch 7 (HJS07)**, engaging in mentorship sessions with industry experts, soft skills development, and educational volunteering.
-- **Community Volunteering:** Serving as an educational mentor at **Hanoi Specialized School for Deaf Children** (*Trường PTCSX Dạy trẻ Câm Điếc Hà Nội - Phường Thanh Xuân*).
-
----
-
-### 🚀 Featured & Recent Projects
-
-#### 🏭 FQC — Final Quality Control Inspection System *(Meiko Automation)*
-*An AI-driven Automated Optical Inspection (AOI) system for real-time defect detection in manufacturing production lines.*
-- **Industrial AI Inspection:** Applied deep learning for automated visual quality control, replacing manual inspection to detect micro-defects on industrial components.
-- **Real-Time Performance:** Engineered inference pipelines focused on low latency, high throughput, and robust performance under varying lighting/factory conditions.
-
-#### 🚗 [VN PlateAI — Vietnam License Plate Recognition System](https://github.com/dom587316/BTL_AI_GROUP_5)
-*An end-to-end, high-performance license plate recognition system utilizing a layered microservices architecture.*
-- **High-Performance AI:** Custom-trained **YOLOv5n/s** models for license plate detection and character recognition (OCR) achieving **94.69% accuracy** on a 471-sample dataset.
-- **Microservice Architecture:** Packaged with **9 Docker containers** including FastAPI, React Frontend, Redis Queue, RQ Worker, PostgreSQL, MinIO, Qdrant Vector DB, Prometheus, and Grafana.
-- **Fuzzy Search Integration:** Leverages **Qdrant Vector DB** to provide similar plate suggestions when OCR has minor character recognition errors.
-- **Low Latency & Scalability:** Designed an async background queue using Redis/RQ. Transitioned to a Warm Cache SimpleWorker strategy reducing inference latency to **100-200ms**.
-- **Real-Time Stream Optimization:** Implemented a **FrameTracker** (IoU & Centroid tracking) at the backend to bypass redundant OCR calls for stationary vehicles, saving 90% CPU/GPU resources.
-- **Full Observability:** Custom Prometheus metrics monitored through Grafana dashboards tracking queue depth, inference latency, and API requests.
-
-#### 🐭 [Micromouse Simulator](https://github.com/dom587316/Micromouse)
-*An interactive simulation of a Micromouse robot solving a maze using classic algorithms.*
-- **Algorithm Design:** Implementations of classic **Floodfill Algorithm** for maze solving.
-- **Hardware Integration:** Arduino implementation to run on real Micromouse physical robots.
+> [!NOTE]
+> Passionate about solving real-world industrial problems using **Deep Learning** & **Computer Vision**. Currently focused on developing real-time automated visual quality control systems and microservice-based AI solutions.
 
 ---
 
-### 🛠 Tech Stack
+## 🏢 Experience & Leadership Activities
 
-###### Programming Languages
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🤖 AI Engineer Intern</h3>
+      <p><b><a href="https://meiko-auto.vn/">Meiko Automation</a></b> • <i>Aug 2026 – Present</i></p>
+      <ul>
+        <li><b>FQC (Final Quality Control) Project:</b> Developing end-to-end Automated Optical Inspection (AOI) & micro-defect detection systems for industrial manufacturing lines.</li>
+        <li><b>Model Optimization & Real-Time Pipeline:</b> Training & fine-tuning Deep Learning models (classification / segmentation) optimized for low latency and high accuracy under complex factory environments.</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
+        <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🤝 Mentee & Volunteer Fellow</h3>
+      <p><b><a href="https://hyundaijumpschool.vn/">Hyundai Jump School Vietnam (HJS07)</a></b></p>
+      <ul>
+        <li><b>Youth Leadership Program:</b> Participated in Batch 7 (HJS07) organized by Hyundai Motor Group & VNU to cultivate career leadership and social contribution skills.</li>
+        <li><b>Educational Volunteering:</b> Serving as a dedicated educational mentor at <b>Hanoi Specialized School for Deaf Children</b> (<i>Trường PTCSX Dạy trẻ Câm Điếc Hà Nội - Phường Thanh Xuân</i>).</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Leadership-002C6C?style=flat-square&logo=hyundai&logoColor=white" />
+        <img src="https://img.shields.io/badge/Volunteering-FF4500?style=flat-square&logo=hands&logoColor=white" />
+        <img src="https://img.shields.io/badge/Mentorship-38BDF8?style=flat-square" />
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🚀 Featured Projects
+
+### 🏭 [FQC — Final Quality Control Inspection System](https://meiko-auto.vn/)
+> **Industrial AI Solution for Automated Defect Inspection in Manufacturing**
+- **AI-Driven Visual Quality Control:** Built Deep Learning models to detect micro-defects on industrial components, replacing prone manual visual inspections.
+- **High Throughput & Low Latency:** Engineered optimized inference pipelines designed for real-time edge deployment and reliable factory line speed.
+- **Tech Stack:** `PyTorch` • `OpenCV` • `FastAPI` • `Docker` • `Industrial Camera Stream`
+
+---
+
+### 🚗 [VN PlateAI — Vietnam License Plate Recognition System](https://github.com/dom587316/BTL_AI_GROUP_5)
+> **End-to-End License Plate Recognition Platform with Microservice Architecture**
+- **High-Performance AI Models:** Custom-trained **YOLOv5n/s** for detection & character recognition (OCR), achieving **94.69% accuracy** on benchmark dataset.
+- **Layered Microservices (9 Docker Containers):** FastAPI, React Frontend, Redis Queue, RQ Worker, PostgreSQL, MinIO, Qdrant Vector DB, Prometheus, and Grafana.
+- **Vector Search & Optimization:** Leveraged **Qdrant Vector DB** for fuzzy similarity search on OCR errors. Built **FrameTracker** (IoU & Centroid) saving **90% GPU/CPU** resources.
+- **Low Latency Pipeline:** Transitioned to Warm Cache SimpleWorker strategy, achieving **100-200ms latency**.
+- **Tech Stack:** `PyTorch` • `YOLOv5` • `FastAPI` • `Redis` • `Qdrant` • `Docker` • `Prometheus` • `Grafana`
+
+---
+
+### 🐭 [Micromouse Simulator](https://github.com/dom587316/Micromouse)
+> **Autonomous Maze-Solving Robot Simulation & Hardware Control**
+- **Algorithm Engineering:** Implemented classic **Floodfill Algorithm** for real-time optimal pathfinding in dynamic maze environments.
+- **Hardware Integration:** Embedded C++/Arduino control algorithms targeting physical Micromouse robot hardware.
+- **Tech Stack:** `C++` • `Arduino` • `Algorithms` • `Robotics`
+
+---
+
+## 🛠 Tech Stack & Tools
+
+### 💻 Programming Languages
 <p align="left">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=python,cpp,c,bash,postgres,mysql,sqlite,redis,mongodb" />
   </a>
 </p>
 
-###### Frameworks, AI Tools & Infrastructure
+### 🤖 AI, Machine Learning & Computer Vision
+<p align="left">
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
+  <img src="https://img.shields.io/badge/YOLOv5/v8-000000?style=for-the-badge&logo=ultralytics&logoColor=white" />
+  <img src="https://img.shields.io/badge/TensorRT-76B900?style=for-the-badge&logo=nvidia&logoColor=white" />
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
+  <img src="https://img.shields.io/badge/Qdrant-DC2626?style=for-the-badge&logo=qdrant&logoColor=white" />
+</p>
+
+### ⚙️ Backend, DevOps & MLOps Infrastructure
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,docker,kubernetes,nginx,prometheus,grafana,githubactions,gcp,aws" />
+    <img src="https://skillicons.dev/icons?i=fastapi,docker,kubernetes,nginx,prometheus,grafana,githubactions,gcp,aws,linux,git" />
   </a>
 </p>
 
 ---
 
-### 📮 Contact & Socials
-
-- 📧 Email: [24022399@vnu.edu.vn](mailto:24022399@vnu.edu.vn)
-- 💼 LinkedIn: [Đỗ Hoàng Minh](https://linkedin.com/in/your-profile)
-- 📊 Kaggle: [dom587316](https://kaggle.com/your-profile)
-
----
-
-### 📈 Contribution Graph
+## 📮 Connect With Me
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dom587316&theme=react-dark&bg_color=0d1117&color=38bdf8&line=38bdf8&point=ffffff&area=true&hide_border=true" alt="dom587316's Activity Graph" width="100%" />
+  <a href="mailto:24022399@vnu.edu.vn">
+    <img src="https://img.shields.io/badge/Email-24022399%40vnu.edu.vn-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/dom587316">
+    <img src="https://img.shields.io/badge/GitHub-dom587316-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://linkedin.com/in/dom587316">
+    <img src="https://img.shields.io/badge/LinkedIn-Đỗ%20Hoàng%20Minh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://kaggle.com/dom587316">
+    <img src="https://img.shields.io/badge/Kaggle-dom587316-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" />
+  </a>
 </p>
 
 ---
 
-### 📊 GitHub Stats
+## 📈 Activity & Analytics Dashboard
 
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=dom587316&show_icons=true&theme=tokyonight&count_private=true&cache_seconds=60" alt="dom587316's GitHub stats" height="180px" />
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=dom587316&layout=compact&theme=tokyonight&cache_seconds=60" alt="Top Langs" height="180px" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dom587316&theme=react-dark&bg_color=0d1117&color=38bdf8&line=38bdf8&point=ffffff&area=true&hide_border=true" alt="dom587316 Activity Graph" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=dom587316&show_icons=true&theme=tokyonight&count_private=true&cache_seconds=60" alt="dom587316 GitHub Stats" height="180px" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=dom587316&layout=compact&theme=tokyonight&cache_seconds=60" alt="Top Languages" height="180px" />
 </p>
 
 <p align="center">
