@@ -5,16 +5,35 @@
 </p>
 
 - 👋 Hi, I'm **Đỗ Hoàng Minh** (he/him)
-- 🎓 Student at **Vietnam National University, Hanoi** (VNU - UET)
-- 🏠 Based in **Hanoi, Vietnam**
-- 📍 Hometown: **Lý Nhân, Hà Nam, Vietnam**
-- 💼 Aspiring **AI Engineer & Deep Learning Researcher**
-- ❤️ Interested in **Computer Vision, MLOps, LLMs, and High-Performance Inference**
-- 💥 PyTorch | FastAPI | Docker | Qdrant
+- 💼 **AI Engineer Intern** at **Meiko Automation** (*FQC Project*, **Aug 2026 – Present**)
+- 🤝 **Mentee & Volunteer Fellow** at **Hyundai Jump School Vietnam (HJS07)**
+- 🎓 **Artificial Intelligence Major** (Class **K69A-AI4**) at **VNU - UET** (*University of Engineering and Technology*)
+- 🏠 Based in **Hanoi, Vietnam** | 📍 Hometown: **Lý Nhân, Hà Nam, Vietnam**
+- ❤️ Interested in **Computer Vision, Industrial AI / AOI, MLOps, LLMs, and High-Performance Inference**
+- 💥 PyTorch | OpenCV | FastAPI | Docker | Qdrant
 
 ---
 
-### 🚀 Featured Projects
+### 🏢 Work Experience & Activities
+
+#### 🤖 AI Engineer Intern — [Meiko Automation](http://meiko-automation.com/) *(Aug 2026 – Present)*
+*Focus: Computer Vision & Industrial AI for Manufacturing Quality Control*
+- **FQC (Final Quality Control) Project:** Developing and deploying automated optical inspection (AOI) and defect detection models for industrial manufacturing.
+- **Model Optimization & Pipeline:** Engineering deep learning models (defect classification / segmentation) optimized for real-time inspection and high accuracy in production environments.
+
+#### 🤝 Mentee & Volunteer Fellow — [Hyundai Jump School Vietnam (HJS07)](https://jumpschool.vn/)
+*Hyundai Motor Group & VNU Youth Leadership & Educational Equality Program*
+- Participated in **Batch 7 (HJS07)**, engaging in mentorship sessions with industry experts, soft skills development, and educational volunteering.
+- **Community Volunteering:** Serving as an educational mentor at **Hanoi Specialized School for Deaf Children** (*Trường PTCSX Dạy trẻ Câm Điếc Hà Nội - Phường Thanh Xuân*).
+
+---
+
+### 🚀 Featured & Recent Projects
+
+#### 🏭 FQC — Final Quality Control Inspection System *(Meiko Automation)*
+*An AI-driven Automated Optical Inspection (AOI) system for real-time defect detection in manufacturing production lines.*
+- **Industrial AI Inspection:** Applied deep learning for automated visual quality control, replacing manual inspection to detect micro-defects on industrial components.
+- **Real-Time Performance:** Engineered inference pipelines focused on low latency, high throughput, and robust performance under varying lighting/factory conditions.
 
 #### 🚗 [VN PlateAI — Vietnam License Plate Recognition System](https://github.com/dom587316/BTL_AI_GROUP_5)
 *An end-to-end, high-performance license plate recognition system utilizing a layered microservices architecture.*
@@ -34,17 +53,17 @@
 
 ### 🛠 Tech Stack
 
-###### I code with
+###### Programming Languages
 <p align="left">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=python,cpp,c,bash,postgres,mysql,sqlite,redis,mongodb" />
   </a>
 </p>
 
-###### I'm also familiar with
+###### Frameworks, AI Tools & Infrastructure
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,docker,kubernetes,nginx,prometheus,grafana,githubactions,gcp,aws" />
+    <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,docker,kubernetes,nginx,prometheus,grafana,githubactions,gcp,aws" />
   </a>
 </p>
 
@@ -76,5 +95,3 @@
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=dom587316&theme=tokyonight&hide_border=true" alt="Streak Stats" />
 </p>
-
-
