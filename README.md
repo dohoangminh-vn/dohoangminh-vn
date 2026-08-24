@@ -16,12 +16,12 @@
 
 ### 🏢 Work Experience & Activities
 
-#### 🤖 AI Engineer Intern — [Meiko Automation](http://meiko-automation.com/) *(Aug 2026 – Present)*
+#### 🤖 AI Engineer Intern — [Meiko Automation](https://meiko-auto.vn/) *(Aug 2026 – Present)*
 *Focus: Computer Vision & Industrial AI for Manufacturing Quality Control*
 - **FQC (Final Quality Control) Project:** Developing and deploying automated optical inspection (AOI) and defect detection models for industrial manufacturing.
 - **Model Optimization & Pipeline:** Engineering deep learning models (defect classification / segmentation) optimized for real-time inspection and high accuracy in production environments.
 
-#### 🤝 Mentee & Volunteer Fellow — [Hyundai Jump School Vietnam (HJS07)](https://jumpschool.vn/)
+#### 🤝 Mentee & Volunteer Fellow — [Hyundai Jump School Vietnam (HJS07)](https://hyundaijumpschool.vn//)
 *Hyundai Motor Group & VNU Youth Leadership & Educational Equality Program*
 - Participated in **Batch 7 (HJS07)**, engaging in mentorship sessions with industry experts, soft skills development, and educational volunteering.
 - **Community Volunteering:** Serving as an educational mentor at **Hanoi Specialized School for Deaf Children** (*Trường PTCSX Dạy trẻ Câm Điếc Hà Nội - Phường Thanh Xuân*).
