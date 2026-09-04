@@ -1,4 +1,4 @@
-# 🐣 Đỗ Hoàng Minh (dom587316)
+# 🐣 Đỗ Hoàng Minh (dohoangminh-vn)
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=200&section=header&text=Do%20Hoang%20Minh&subtext=Computer%20Vision%20%7C%20AI%20Engineer%20Intern%20%7C%20VNU-UET&fontSize=38&subFontSize=16&fontAlignY=38&animation=twinkling&theme=tokyonight" width="100%" />
@@ -19,7 +19,7 @@
 
 <p align="center">
   <a href="./CV_Do_Hoang_Minh.md"><img src="https://img.shields.io/badge/Resume-View%20Full%20CV-FF5722?style=for-the-badge&logo=todoist&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=dom587316&label=Profile%20Views&color=38bdf8&style=for-the-badge" alt="dom587316 views" />
+  <img src="https://komarev.com/ghpvc/?username=dohoangminh-vn&label=Profile%20Views&color=38bdf8&style=for-the-badge" alt="dohoangminh-vn views" />
 </p>
 
 ---
@@ -27,10 +27,10 @@
 ## 🙋‍♂️ Giới Thiệu (About Me)
 
 ```yaml
-Họ tên: Đỗ Hoàng Minh (dom587316)
+Họ tên: Đỗ Hoàng Minh (dohoangminh-vn)
 Học vấn: Sinh viên ngành Trí tuệ Nhân tạo, Trường ĐH Công nghệ - ĐHQGHN (VNU-UET, Lớp K69A-AI4)
 Thực tập: Cựu AI Engineer Intern @ Meiko Automation (03/08/2026 – 28/08/2026, Dự án Giám sát buồn ngủ công nhân FQC)
-Hoạt động xã hội: Mentee & Tình nguyện viên giáo dục @ Hyundai Jump School Vietnam (HJS07)
+Hoạt động xã hội: Mentee & Tình nguyện viên giáo dục @ Hyundai Jump School Vietnam (HJS07, 09/2026 – Hiện tại)
 Nơi ở hiện tại: Hà Nội, Việt Nam (Quê quán: Lý Nhân, Hà Nam)
 Định hướng chuyên môn: Xử lý ảnh (Computer Vision / Image Processing) & Edge AI
 Mục tiêu phát triển: Không ngừng học hỏi, rèn luyện kỹ năng thực tế và thử sức ở nhiều lĩnh vực liên ngành (Giám sát an toàn/Thị giác công nghiệp, ADAS/Smart Mobility, Robotics, Microservices)
@@ -62,7 +62,7 @@ Mục tiêu phát triển: Không ngừng học hỏi, rèn luyện kỹ năng t
     </td>
     <td width="50%" valign="top">
       <h3>🤝 Mentee & Tình Nguyện Viên Giáo Dục</h3>
-      <p><b><a href="https://hyundaijumpschool.vn/">Hyundai Jump School Vietnam (HJS07)</a></b> • <i>2025 – Hiện tại</i></p>
+      <p><b><a href="https://hyundaijumpschool.vn/">Hyundai Jump School Vietnam (HJS07)</a></b> • <i>09/2026 – Hiện tại</i></p>
       <ul>
         <li><b>Chương trình Lãnh đạo trẻ:</b> Trở thành thành viên thế hệ 7 (HJS07) do Tập đoàn Hyundai Motor phối hợp cùng ĐHQGHN tổ chức, được đào tạo và nhận mentorship định hướng nghề nghiệp.</li>
         <li><b>Tình nguyện vì cộng đồng:</b> Tham gia đồng hành, giảng dạy và hỗ trợ học sinh khiếm thính tại <b>Trường PTCS Dân lập Dạy trẻ Câm Điếc Hà Nội</b> (<i>phường Thanh Xuân, Hà Nội</i>).</li>
@@ -99,7 +99,7 @@ Mục tiêu phát triển: Không ngừng học hỏi, rèn luyện kỹ năng t
 
 ---
 
-### 🚙 [VN PlateAI — Vietnam License Plate Recognition System](https://github.com/dom587316/BTL_AI_GROUP_5)
+### 🚙 [VN PlateAI — Vietnam License Plate Recognition System](https://github.com/dohoangminh-vn/BTL_AI_GROUP_5)
 > **Hệ thống nhận diện biển số xe máy & ô tô theo kiến trúc Microservices**  
 > *Dự án môn học Trí tuệ nhân tạo (VNU-UET)*
 - **Bài toán thực tế:** Phát hiện vùng biển số và đọc ký tự (OCR) từ camera giám sát giao thông trong nhiều điều kiện góc chụp và ánh sáng khác nhau.
@@ -109,7 +109,7 @@ Mục tiêu phát triển: Không ngừng học hỏi, rèn luyện kỹ năng t
 
 ---
 
-### 🐭 [Micromouse Autonomous Maze-Solver](https://github.com/dom587316/Micromouse)
+### 🐭 [Micromouse Autonomous Maze-Solver](https://github.com/dohoangminh-vn/Micromouse)
 > **Mô phỏng và lập trình điều khiển robot tự hành tìm đường trong mê cung**
 - **Bài toán thực tế:** Giải thuật tìm đường đi ngắn nhất đến đích trong mê cung chưa biết trước cấu trúc.
 - **Thực hiện & Học được:** Cài đặt thuật toán Floodfill tối ưu hóa lộ trình di chuyển thời gian thực; kết hợp lập trình nhúng điều khiển robot với C++/Arduino.
@@ -151,8 +151,8 @@ Mục tiêu phát triển: Không ngừng học hỏi, rèn luyện kỹ năng t
   <a href="mailto:24022399@vnu.edu.vn">
     <img src="https://img.shields.io/badge/Email-24022399%40vnu.edu.vn-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://github.com/dom587316">
-    <img src="https://img.shields.io/badge/GitHub-dom587316-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <a href="https://github.com/dohoangminh-vn">
+    <img src="https://img.shields.io/badge/GitHub-dohoangminh--vn-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/in/do-hoang-minh-uet/">
     <img src="https://img.shields.io/badge/LinkedIn-Do%20Hoang%20Minh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
@@ -167,14 +167,14 @@ Mục tiêu phát triển: Không ngừng học hỏi, rèn luyện kỹ năng t
 ## 📈 Hoạt Động GitHub
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dom587316&theme=react-dark&bg_color=0d1117&color=38bdf8&line=38bdf8&point=ffffff&area=true&hide_border=true" alt="dom587316 Activity Graph" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dohoangminh-vn&theme=react-dark&bg_color=0d1117&color=38bdf8&line=38bdf8&point=ffffff&area=true&hide_border=true" alt="dohoangminh-vn Activity Graph" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=dom587316&show_icons=true&theme=tokyonight&count_private=true&cache_seconds=60" alt="dom587316 GitHub Stats" height="180px" />
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=dom587316&layout=compact&theme=tokyonight&cache_seconds=60" alt="Top Languages" height="180px" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=dohoangminh-vn&show_icons=true&theme=tokyonight&count_private=true&cache_seconds=60" alt="dohoangminh-vn GitHub Stats" height="180px" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=dohoangminh-vn&layout=compact&theme=tokyonight&cache_seconds=60" alt="Top Languages" height="180px" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=dom587316&theme=tokyonight&hide_border=true" alt="Streak Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=dohoangminh-vn&theme=tokyonight&hide_border=true" alt="Streak Stats" />
 </p>

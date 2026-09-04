@@ -1,7 +1,7 @@
 # ĐỖ HOÀNG MINH
 **Sinh viên Trí tuệ Nhân tạo (K69A-AI4 - VNU-UET) | Định hướng Xử lý ảnh & Khám phá AI Đa lĩnh vực**
 
-📍 Hà Nội, Việt Nam | 📧 [24022399@vnu.edu.vn](mailto:24022399@vnu.edu.vn) | 💼 [LinkedIn](https://www.linkedin.com/in/do-hoang-minh-uet/) | 🐙 [GitHub](https://github.com/dom587316) | 📊 [Kaggle](https://kaggle.com/dom587316)
+📍 Hà Nội, Việt Nam | 📧 [24022399@vnu.edu.vn](mailto:24022399@vnu.edu.vn) | 💼 [LinkedIn](https://www.linkedin.com/in/do-hoang-minh-uet/) | 🐙 [GitHub](https://github.com/dohoangminh-vn) | 📊 [Kaggle](https://kaggle.com/dom587316)
 
 ---
 
@@ -34,13 +34,13 @@ Sinh viên năm thứ 2 chuyên ngành Trí tuệ Nhân tạo (lớp **K69A-AI4*
 - **Mục tiêu:** Đo lường khoảng cách đến phương tiện phía trước và đưa ra cảnh báo va chạm sớm (FCW/TTC) trên thiết bị di động chỉ bằng camera thông thường.
 - **Thực hiện & Học được:** Nghiên cứu bóc tách mô hình thị giác Comma.ai OpenPilot (driving model ONNX) và HybridNets; phát triển thuật toán IPM (Inverse Perspective Mapping) kết hợp cảm biến gia tốc/con quay hồi chuyển (IMU) để tự động bù góc chúc/nghiêng của xe theo thời gian thực; thử nghiệm tối ưu hóa mô hình phục vụ suy luận trên phần cứng di động/edge.
 
-### **VN PlateAI — Vietnam License Plate Recognition System** | [GitHub Repo](https://github.com/dom587316/BTL_AI_GROUP_5)
+### **VN PlateAI — Vietnam License Plate Recognition System** | [GitHub Repo](https://github.com/dohoangminh-vn/BTL_AI_GROUP_5)
 *Microservices Architecture | Deep Learning | Vector Search*
 - **Mục tiêu:** Xây dựng hệ thống nhận diện biển số xe máy và ô tô Việt Nam hoàn chỉnh phục vụ giám sát giao thông thông minh.
 - **Thực hiện & Học được:** Huấn luyện mô hình YOLOv5 cho định vị biển số và OCR ký tự; xây dựng bộ lọc FrameTracker (IoU + Centroid) giúp giảm tới 90% số lần suy luận dư thừa với xe dừng/đỗ; tích hợp Qdrant Vector DB tìm kiếm tương đồng vector để hỗ trợ sửa lỗi đọc OCR.
 - **Kiến trúc hệ thống:** Triển khai theo kiến trúc microservices (FastAPI, Redis Queue, RQ Worker, PostgreSQL, MinIO, Docker) với độ trễ phản hồi 100-200ms.
 
-### **Micromouse Autonomous Simulator & Control** | [GitHub Repo](https://github.com/dom587316/Micromouse)
+### **Micromouse Autonomous Simulator & Control** | [GitHub Repo](https://github.com/dohoangminh-vn/Micromouse)
 *Robotics | Algorithms | Embedded C++*
 - **Mục tiêu:** Mô phỏng và điều khiển robot tự hành tìm đường trong mê cung chưa biết trước địa hình.
 - **Thực hiện & Học được:** Cài đặt thuật toán Floodfill tối ưu hóa lộ trình di chuyển thời gian thực; lập trình vi điều khiển C++/Arduino để đồng bộ thuật toán với chuyển động cơ học của robot.
@@ -53,7 +53,7 @@ Sinh viên năm thứ 2 chuyên ngành Trí tuệ Nhân tạo (lớp **K69A-AI4*
 **Cử nhân ngành Trí tuệ Nhân tạo (Lớp K69A-AI4)** | *2024 – Hiện tại*
 
 ### **Chương trình Học bổng & Lãnh đạo Trẻ Hyundai Jump School Vietnam (HJS07)**
-**Mentee & Tình nguyện viên Giáo dục (Thế hệ 7)** | *2025 – Hiện tại*
+**Mentee & Tình nguyện viên Giáo dục (Thế hệ 7)** | *09/2026 – Hiện tại*
 - Tham gia chương trình do Tập đoàn Hyundai Motor phối hợp cùng ĐHQGHN tổ chức; rèn luyện kỹ năng mềm, tư duy phụng sự xã hội và nhận cố vấn định hướng nghề nghiệp từ các chuyên gia.
 - **Đóng góp cộng đồng:** Trực tiếp tham gia đồng hành, giảng dạy và hỗ trợ học sinh khiếm thính tại **Trường PTCS Dân lập Dạy trẻ Câm Điếc Hà Nội** (phường Thanh Xuân, Hà Nội).
 
