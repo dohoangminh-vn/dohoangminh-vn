@@ -1,17 +1,17 @@
 # 🐣 Đỗ Hoàng Minh (dom587316)
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=200&section=header&text=Do%20Hoang%20Minh&subtext=AI%20Engineer%20Intern%20%7C%20Computer%20Vision%20%7C%20VNU-UET&fontSize=38&subFontSize=16&fontAlignY=38&animation=twinkling&theme=tokyonight" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=200&section=header&text=Do%20Hoang%20Minh&subtext=Computer%20Vision%20%7C%20AI%20Engineer%20Intern%20%7C%20VNU-UET&fontSize=38&subFontSize=16&fontAlignY=38&animation=twinkling&theme=tokyonight" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=AI+Engineer+Intern+%40+Meiko+Automation+(FQC+Project);VNU-UET+K69A-AI4+%7C+Artificial+Intelligence;Mentee+%26+Volunteer+Fellow+%40+Hyundai+Jump+School+(HJS07);Computer+Vision+%7C+Industrial+AI+%7C+MLOps+%7C+High-Performance+Inference" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=VNU-UET+K69A-AI4+%7C+Artificial+Intelligence;Ex-AI+Engineer+Intern+%40+Meiko+Automation+(03%2F08+-+28%2F08%2F2026);Mentee+%26+Volunteer+Fellow+%40+Hyundai+Jump+School+(HJS07);Computer+Vision+%26+Image+Processing+%7C+Multidisciplinary+AI+Explorer" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://meiko-auto.vn/"><img src="https://img.shields.io/badge/Work-AI%20Engineer%20Intern%20%40%20Meiko%20Automation-007ACC?style=for-the-badge&logo=openai&logoColor=white" /></a>
+  <a href="https://meiko-auto.vn/"><img src="https://img.shields.io/badge/Internship-Meiko%20Automation%20(03%2F08--28%2F08%2F2026)-007ACC?style=for-the-badge&logo=openai&logoColor=white" /></a>
   <a href="https://hyundaijumpschool.vn/"><img src="https://img.shields.io/badge/Fellowship-Hyundai%20Jump%20School%207th%20(HJS07)-002C6C?style=for-the-badge&logo=hyundai&logoColor=white" /></a>
   <a href="https://uet.vnu.edu.vn/"><img src="https://img.shields.io/badge/Education-VNU--UET%20%7C%20K69A--AI4-38BDF8?style=for-the-badge&logo=google-scholar&logoColor=white" /></a>
   <img src="https://img.shields.io/badge/Location-Hanoi%2C%20Vietnam-FF4500?style=for-the-badge&logo=google-maps&logoColor=white" />
@@ -24,51 +24,53 @@
 
 ---
 
-## 🙋‍♂️ About Me
+## 🙋‍♂️ Giới Thiệu (About Me)
 
 ```yaml
-Name: Đỗ Hoàng Minh (dom587316)
-Current Role: AI Engineer Intern @ Meiko Automation
-Education: B.S. in Artificial Intelligence, VNU University of Engineering and Technology (VNU-UET, Class K69A-AI4)
-Fellowship: Mentee & Volunteer Fellow @ Hyundai Jump School Vietnam (HJS07)
-Location: Hanoi, Vietnam (Hometown: Lý Nhân, Hà Nam)
-Primary Focus: Computer Vision, Industrial AI / AOI, MLOps, LLMs & High-Performance Model Inference
+Họ tên: Đỗ Hoàng Minh (dom587316)
+Học vấn: Sinh viên ngành Trí tuệ Nhân tạo, Trường ĐH Công nghệ - ĐHQGHN (VNU-UET, Lớp K69A-AI4)
+Thực tập: Cựu AI Engineer Intern @ Meiko Automation (03/08/2026 – 28/08/2026, Dự án Giám sát buồn ngủ công nhân FQC)
+Hoạt động xã hội: Mentee & Tình nguyện viên giáo dục @ Hyundai Jump School Vietnam (HJS07)
+Nơi ở hiện tại: Hà Nội, Việt Nam (Quê quán: Lý Nhân, Hà Nam)
+Định hướng chuyên môn: Xử lý ảnh (Computer Vision / Image Processing) & Edge AI
+Mục tiêu phát triển: Không ngừng học hỏi, rèn luyện kỹ năng thực tế và thử sức ở nhiều lĩnh vực liên ngành (Giám sát an toàn/Thị giác công nghiệp, ADAS/Smart Mobility, Robotics, Microservices)
 ```
 
 > [!NOTE]
-> Passionate about solving real-world industrial problems using **Deep Learning** & **Computer Vision**. Currently focused on developing real-time automated visual quality control systems and microservice-based AI solutions.
+> Mình là sinh viên ngành Trí tuệ nhân tạo (K69A-AI4) tại VNU-UET, định hướng tập trung vào **Xử lý ảnh (Computer Vision & Image Processing)**. Mình ưu tiên giải quyết các bài toán kỹ thuật mang tính ứng dụng thực tiễn, luôn chủ động học hỏi và trải nghiệm qua nhiều bài toán đa dạng—từ thị giác giám sát an toàn lao động trong nhà máy, hệ thống trợ lái trên thiết bị di động (ADAS), đến robot tự hành và kiến trúc microservices—với tinh thần cầu thị và không ngừng hoàn thiện bản thân.
 
 ---
 
-## 🏢 Experience & Leadership Activities
+## 🏢 Kinh Nghiệm & Hoạt Động Xã Hội
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🤖 AI Engineer Intern</h3>
-      <p><b><a href="https://meiko-auto.vn/">Meiko Automation</a></b> • <i>Aug 2026 – Present</i></p>
+      <h3>🤖 Cựu AI Engineer Intern</h3>
+      <p><b><a href="https://meiko-auto.vn/">Meiko Automation</a></b> • <i>03/08/2026 – 28/08/2026</i></p>
       <ul>
-        <li><b>FQC (Final Quality Control) Project:</b> Developing end-to-end Automated Optical Inspection (AOI) & micro-defect detection systems for industrial manufacturing lines.</li>
-        <li><b>Model Optimization & Real-Time Pipeline:</b> Training & fine-tuning Deep Learning models (classification / segmentation) optimized for low latency and high accuracy under complex factory environments.</li>
+        <li><b>Dự án Giám sát buồn ngủ công nhân FQC:</b> Nghiên cứu và xây dựng giải pháp thị giác máy tính giám sát trạng thái tập trung và cảnh báo buồn ngủ cho công nhân tại công đoạn kiểm tra chất lượng cuối (FQC - Final Quality Control) nhằm hạn chế rủi ro bỏ sót lỗi sản phẩm.</li>
+        <li><b>Thực nghiệm thuật toán & mô hình:</b> Áp dụng các kỹ thuật Computer Vision (định vị khuôn mặt, trích xuất facial landmarks, chỉ số EAR nhắm mắt, ngáp và tư thế đầu head pose) để phát hiện sớm dấu hiệu ngủ gật hoặc mất tập trung trong thời gian thực.</li>
+        <li><b>Thách thức thực tế & Triển khai:</b> Giải quyết bài toán thực tế trong nhà xưởng (công nhân đeo khẩu trang, góc camera lệch, ánh sáng biến động); tối ưu và đóng gói dịch vụ API với FastAPI và Docker để xử lý luồng camera liên tục.</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
         <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
+        <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
         <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
         <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>🤝 Mentee & Volunteer Fellow</h3>
-      <p><b><a href="https://hyundaijumpschool.vn/">Hyundai Jump School Vietnam (HJS07)</a></b></p>
+      <h3>🤝 Mentee & Tình Nguyện Viên Giáo Dục</h3>
+      <p><b><a href="https://hyundaijumpschool.vn/">Hyundai Jump School Vietnam (HJS07)</a></b> • <i>2025 – Hiện tại</i></p>
       <ul>
-        <li><b>Youth Leadership Program:</b> Participated in Batch 7 (HJS07) organized by Hyundai Motor Group & VNU to cultivate career leadership and social contribution skills.</li>
-        <li><b>Educational Volunteering:</b> Serving as a dedicated educational mentor at <b>Hanoi Specialized School for Deaf Children</b> (<i>Trường PTCSDL Dạy trẻ Câm Điếc Hà Nội - Phường Thanh Xuân</i>).</li>
+        <li><b>Chương trình Lãnh đạo trẻ:</b> Trở thành thành viên thế hệ 7 (HJS07) do Tập đoàn Hyundai Motor phối hợp cùng ĐHQGHN tổ chức, được đào tạo và nhận mentorship định hướng nghề nghiệp.</li>
+        <li><b>Tình nguyện vì cộng đồng:</b> Tham gia đồng hành, giảng dạy và hỗ trợ học sinh khiếm thính tại <b>Trường PTCS Dân lập Dạy trẻ Câm Điếc Hà Nội</b> (<i>phường Thanh Xuân, Hà Nội</i>).</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/Leadership-002C6C?style=flat-square&logo=hyundai&logoColor=white" />
-        <img src="https://img.shields.io/badge/Volunteering-FF4500?style=flat-square&logo=hands&logoColor=white" />
-        <img src="https://img.shields.io/badge/Mentorship-38BDF8?style=flat-square" />
+        <img src="https://img.shields.io/badge/Hyundai%20Jump%20School-002C6C?style=flat-square&logo=hyundai&logoColor=white" />
+        <img src="https://img.shields.io/badge/Volunteer-FF4500?style=flat-square&logo=hands&logoColor=white" />
+        <img src="https://img.shields.io/badge/Thanh%20Xuan-38BDF8?style=flat-square" />
       </p>
     </td>
   </tr>
@@ -76,64 +78,74 @@ Primary Focus: Computer Vision, Industrial AI / AOI, MLOps, LLMs & High-Performa
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Các Dự Án Thực Tế (Featured Projects)
 
-### 🏭 [FQC — Final Quality Control Inspection System](https://meiko-auto.vn/)
-> **Industrial AI Solution for Automated Defect Inspection in Manufacturing**
-- **AI-Driven Visual Quality Control:** Built Deep Learning models to detect micro-defects on industrial components, replacing prone manual visual inspections.
-- **High Throughput & Low Latency:** Engineered optimized inference pipelines designed for real-time edge deployment and reliable factory line speed.
-- **Tech Stack:** `PyTorch` • `OpenCV` • `FastAPI` • `Docker` • `Industrial Camera Stream`
-
----
-
-### 🚗 [VN PlateAI — Vietnam License Plate Recognition System](https://github.com/dom587316/BTL_AI_GROUP_5)
-> **End-to-End License Plate Recognition Platform with Microservice Architecture**
-- **High-Performance AI Models:** Custom-trained **YOLOv5n/s** for detection & character recognition (OCR), achieving **94.69% accuracy** on benchmark dataset.
-- **Layered Microservices (9 Docker Containers):** FastAPI, React Frontend, Redis Queue, RQ Worker, PostgreSQL, MinIO, Qdrant Vector DB, Prometheus, and Grafana.
-- **Vector Search & Optimization:** Leveraged **Qdrant Vector DB** for fuzzy similarity search on OCR errors. Built **FrameTracker** (IoU & Centroid) saving **90% GPU/CPU** resources.
-- **Low Latency Pipeline:** Transitioned to Warm Cache SimpleWorker strategy, achieving **100-200ms latency**.
-- **Tech Stack:** `PyTorch` • `YOLOv5` • `FastAPI` • `Redis` • `Qdrant` • `Docker` • `Prometheus` • `Grafana`
+### 🏭 [FQC — Worker Drowsiness Detection System](https://meiko-auto.vn/)
+> **Hệ thống thị giác máy tính giám sát trạng thái tập trung & cảnh báo buồn ngủ công nhân FQC**  
+> *Dự án thực tập tại Meiko Automation (03/08/2026 – 28/08/2026)*
+- **Bài toán thực tế:** Công đoạn kiểm tra chất lượng cuối (FQC) đòi hỏi công nhân phải quan sát liên tục và tập trung cao độ; sự mệt mỏi hay ngủ gật có thể dẫn đến việc bỏ sót linh kiện lỗi. Hệ thống giúp giám sát và đưa ra cảnh báo kịp thời khi phát hiện dấu hiệu buồn ngủ/mất tập trung.
+- **Thực hiện & Học được:** Áp dụng các kỹ thuật thị giác máy tính để nhận diện khuôn mặt, trích xuất điểm mốc (facial landmarks), tính toán tỷ lệ chớp/nhắm mắt (EAR), trạng thái ngáp và góc nghiêng đầu (head pose); trực tiếp giải quyết các vấn đề thực tế như công nhân đeo khẩu trang/mũ bảo hộ và biến động ánh sáng tại xưởng.
+- **Triển khai:** Đóng gói mô hình thành dịch vụ API với FastAPI và Docker, đảm bảo xử lý luồng camera ổn định, liên tục theo thời gian thực.
+- **Tech Stack:** `OpenCV` • `PyTorch` • `Facial Landmarks` • `FastAPI` • `Docker`
 
 ---
 
-### 🐭 [Micromouse Simulator](https://github.com/dom587316/Micromouse)
-> **Autonomous Maze-Solving Robot Simulation & Hardware Control**
-- **Algorithm Engineering:** Implemented classic **Floodfill Algorithm** for real-time optimal pathfinding in dynamic maze environments.
-- **Hardware Integration:** Embedded C++/Arduino control algorithms targeting physical Micromouse robot hardware.
-- **Tech Stack:** `C++` • `Arduino` • `Algorithms` • `Robotics`
+### 🚗 Edge ADAS & Monocular Vision Pipeline
+> **Nghiên cứu thị giác máy tính trợ lái và ước lượng khoảng cách thời gian thực trên thiết bị di động**
+- **Bài toán thực tế:** Đo lường khoảng cách đến xe phía trước và đưa ra cảnh báo va chạm sớm (FCW/TTC) theo tiêu chuẩn khoảng cách an toàn, chỉ sử dụng camera góc rộng của điện thoại.
+- **Thực hiện & Học được:** Nghiên cứu bóc tách mô hình thị giác Comma.ai OpenPilot (driving model ONNX) và HybridNets; phát triển thuật toán IPM (Inverse Perspective Mapping) kết hợp cảm biến IMU (con quay hồi chuyển) để tự động bù góc chúc/nghiêng xe theo thời gian thực.
+- **Tối ưu suy luận:** Thử nghiệm triển khai mô hình học sâu suy luận trên phần cứng di động/edge phục vụ xử lý luồng video camera trực tiếp.
+- **Tech Stack:** `Python` • `ONNX Runtime` • `OpenCV` • `Sensor Fusion (IMU)` • `Edge AI`
 
 ---
 
-## 🛠 Tech Stack & Tools
+### 🚙 [VN PlateAI — Vietnam License Plate Recognition System](https://github.com/dom587316/BTL_AI_GROUP_5)
+> **Hệ thống nhận diện biển số xe máy & ô tô theo kiến trúc Microservices**  
+> *Dự án môn học Trí tuệ nhân tạo (VNU-UET)*
+- **Bài toán thực tế:** Phát hiện vùng biển số và đọc ký tự (OCR) từ camera giám sát giao thông trong nhiều điều kiện góc chụp và ánh sáng khác nhau.
+- **Thực hiện & Học được:** Huấn luyện mô hình YOLOv5 cho định vị biển số và OCR; xây dựng bộ lọc theo dõi FrameTracker (IoU + Centroid) giúp giảm tới 90% số lần suy luận trùng lặp với các phương tiện đứng yên; ứng dụng Qdrant Vector DB tìm kiếm tương đồng vector để hỗ trợ sửa lỗi đọc OCR.
+- **Kiến trúc hệ thống:** Triển khai 9 dịch vụ microservices (FastAPI, Redis Queue, RQ Worker, PostgreSQL, MinIO, Qdrant, Docker) với độ trễ phản hồi 100-200ms.
+- **Tech Stack:** `PyTorch` • `YOLOv5` • `FastAPI` • `Redis` • `Qdrant` • `Docker`
 
-### 💻 Programming Languages
+---
+
+### 🐭 [Micromouse Autonomous Maze-Solver](https://github.com/dom587316/Micromouse)
+> **Mô phỏng và lập trình điều khiển robot tự hành tìm đường trong mê cung**
+- **Bài toán thực tế:** Giải thuật tìm đường đi ngắn nhất đến đích trong mê cung chưa biết trước cấu trúc.
+- **Thực hiện & Học được:** Cài đặt thuật toán Floodfill tối ưu hóa lộ trình di chuyển thời gian thực; kết hợp lập trình nhúng điều khiển robot với C++/Arduino.
+- **Tech Stack:** `C++` • `Arduino` • `Thuật toán đồ thị` • `Robotics`
+
+---
+
+## 🛠 Kỹ Năng & Công Cụ (Tech Stack)
+
+### 💻 Ngôn Ngữ Lập Trình
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,cpp,c,bash,postgres,mysql,sqlite,redis,mongodb" />
+    <img src="https://skillicons.dev/icons?i=python,cpp,c,bash,postgres,mysql,sqlite,redis" />
   </a>
 </p>
 
-### 🤖 AI, Machine Learning & Computer Vision
+### 🤖 Xử Lý Ảnh & Trí Tuệ Nhân Tạo
 <p align="left">
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
   <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
   <img src="https://img.shields.io/badge/YOLOv5/v8-000000?style=for-the-badge&logo=ultralytics&logoColor=white" />
+  <img src="https://img.shields.io/badge/ONNX%20Runtime-005CED?style=for-the-badge&logo=onnx&logoColor=white" />
   <img src="https://img.shields.io/badge/TensorRT-76B900?style=for-the-badge&logo=nvidia&logoColor=white" />
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
   <img src="https://img.shields.io/badge/Qdrant-DC2626?style=for-the-badge&logo=qdrant&logoColor=white" />
 </p>
 
-### ⚙️ Backend, DevOps & MLOps Infrastructure
+### ⚙️ Backend, Hệ Thống & MLOps
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=fastapi,docker,kubernetes,nginx,prometheus,grafana,githubactions,gcp,aws,linux,git" />
+    <img src="https://skillicons.dev/icons?i=fastapi,docker,linux,git,githubactions,nginx,prometheus,grafana" />
   </a>
 </p>
 
 ---
 
-## 📮 Connect With Me
+## 📮 Thông Tin Liên Hệ
 
 <p align="center">
   <a href="mailto:24022399@vnu.edu.vn">
@@ -152,7 +164,7 @@ Primary Focus: Computer Vision, Industrial AI / AOI, MLOps, LLMs & High-Performa
 
 ---
 
-## 📈 Activity & Analytics Dashboard
+## 📈 Hoạt Động GitHub
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=dom587316&theme=react-dark&bg_color=0d1117&color=38bdf8&line=38bdf8&point=ffffff&area=true&hide_border=true" alt="dom587316 Activity Graph" width="100%" />
