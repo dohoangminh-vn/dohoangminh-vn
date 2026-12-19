@@ -1,66 +1,73 @@
 # ĐỖ HOÀNG MINH
-**Sinh viên Trí tuệ Nhân tạo (K69A-AI4 - VNU-UET) | Định hướng Xử lý ảnh & Khám phá AI Đa lĩnh vực**
+**Sinh viên Trí tuệ Nhân tạo (K69A-AI4 — VNU-UET) | Computer Vision & Edge AI**
 
-📍 Hà Nội, Việt Nam | 📧 [24022399@vnu.edu.vn](mailto:24022399@vnu.edu.vn) | 💼 [LinkedIn](https://www.linkedin.com/in/do-hoang-minh-uet/) | 🐙 [GitHub](https://github.com/dohoangminh-vn) | 📊 [Kaggle](https://kaggle.com/dom587316)
-
----
-
-## 🎯 TÓM TẮT NGHỀ NGHIỆP (PROFESSIONAL SUMMARY)
-
-Sinh viên năm thứ 2 chuyên ngành Trí tuệ Nhân tạo (lớp **K69A-AI4**), **Trường Đại học Công nghệ – Đại học Quốc gia Hà Nội (VNU-UET)**. Định hướng phát triển chuyên sâu vào **Xử lý ảnh (Computer Vision / Image Processing)** và luôn mong muốn được học hỏi, thử sức ở **đa dạng lĩnh vực kỹ thuật** (Giám sát an toàn/Thị giác công nghiệp, Edge AI/ADAS, Robotics, Microservices). Có kinh nghiệm thực tập thực tế tại **Meiko Automation** (dự án Giám sát buồn ngủ công nhân FQC) và tích cực tham gia các hoạt động xã hội vì cộng đồng (**Hyundai Jump School HJS07**). Tinh thần làm việc cầu thị, chủ động tìm tòi, ưu tiên các giải pháp kỹ thuật mang tính thực tế và tối ưu hiệu năng.
+Hà Nội, Việt Nam | [24022399@vnu.edu.vn](mailto:24022399@vnu.edu.vn) | [LinkedIn](https://www.linkedin.com/in/do-hoang-minh-uet/) | [GitHub](https://github.com/dohoangminh-vn) | [Kaggle](https://www.kaggle.com/dom587316)
 
 ---
 
-## 💼 KINH NGHIỆM LÀM VIỆC (WORK EXPERIENCE)
+## TÓM TẮT NGHỀ NGHIỆP (PROFESSIONAL SUMMARY)
+
+Sinh viên ngành Trí tuệ Nhân tạo (lớp **K69A-AI4**), **Trường Đại học Công nghệ – Đại học Quốc gia Hà Nội (VNU-UET)**. Định hướng chuyên sâu vào **Xử lý ảnh (Computer Vision / Image Processing)** và **Edge AI**, đồng thời chủ động rèn luyện kỹ năng thực tế trên nhiều bài toán ứng dụng đa lĩnh vực (giám sát an toàn nhà xưởng, ADAS/3D Vision, Graph Machine Learning, Data Mining và triển khai hệ thống). Có kinh nghiệm thực tập AI Engineer tại **Meiko Automation** (dự án Giám sát buồn ngủ công nhân FQC) và tham gia chương trình tình nguyện giáo dục **Hyundai Jump School Vietnam (HJS07)**.
+
+---
+
+## KINH NGHIỆM LÀM VIỆC (WORK EXPERIENCE)
 
 ### **Công ty TNHH Meiko Automation** | Hà Nội, Việt Nam
 **Thực tập sinh AI Engineer — Dự án Giám sát Buồn ngủ Công nhân FQC (Worker Drowsiness Detection)** | *03/08/2026 – 28/08/2026*
-- **Bài toán giám sát an toàn lao động:** Nghiên cứu và xây dựng giải pháp thị giác máy tính phát hiện dấu hiệu mệt mỏi, mất tập trung và buồn ngủ của công nhân tại công đoạn kiểm tra chất lượng cuối (FQC - Final Quality Control) nhằm hạn chế rủi ro bỏ sót lỗi sản phẩm.
-- **Thực nghiệm thuật toán & mô hình:** Ứng dụng OpenCV và các mô hình Computer Vision để định vị khuôn mặt, trích xuất điểm mốc (facial landmarks), theo dõi cử động mắt (chỉ số EAR), trạng thái ngáp và hướng nhìn/tư thế đầu (head pose) trong thời gian thực.
-- **Xử lý thách thức thực tế & Triển khai:** Giải quyết các bài toán nhiễu trong môi trường nhà xưởng (công nhân đeo khẩu trang/mũ bảo hộ, góc camera lệch, ánh sáng biến động); đóng gói hệ thống dưới dạng dịch vụ API với FastAPI và Docker để xử lý luồng camera liên tục.
+- **Bài toán giám sát an toàn lao động:** Nghiên cứu và xây dựng giải pháp thị giác máy tính phát hiện dấu hiệu mệt mỏi, mất tập trung và buồn ngủ của công nhân tại công đoạn kiểm tra chất lượng cuối (FQC — Final Quality Control) nhằm hạn chế rủi ro bỏ sót lỗi sản phẩm.
+- **Thực nghiệm thuật toán & mô hình:** Ứng dụng OpenCV và các mô hình Computer Vision định vị khuôn mặt, trích xuất điểm mốc (facial landmarks), theo dõi chỉ số nhắm mắt (EAR), trạng thái ngáp và tư thế đầu (head pose) theo thời gian thực.
+- **Thách thức thực tế & Triển khai:** Xử lý nhiễu trong môi trường nhà xưởng (công nhân đeo khẩu trang/mũ bảo hộ, góc camera lệch, ánh sáng biến động); đóng gói dịch vụ API với FastAPI và Docker để xử lý luồng camera liên tục.
 
 ---
 
-## 🚀 CÁC DỰ ÁN KỸ THUẬT TIÊU BIỂU (FEATURED PROJECTS)
+## DỰ ÁN KỸ THUẬT TIÊU BIỂU (SELECTED PROJECTS)
 
-### **FQC — Worker Drowsiness Detection System** | Meiko Automation *(03/08/2026 – 28/08/2026)*
-*Computer Vision | OpenCV | Facial Landmarks | FastAPI | Docker*
-- **Mục tiêu:** Cảnh báo sớm trạng thái buồn ngủ và suy giảm tập trung của công nhân tại dây chuyền kiểm tra chất lượng cuối FQC.
-- **Thực hiện & Học được:** Tiếp cận dữ liệu thực tế tại xưởng; thiết kế pipeline xử lý video trực tiếp; tính toán các chỉ số sinh trắc học hành vi (EAR/MAR, head pose) kết hợp điều kiện ràng buộc thời gian để giảm thiểu tỷ lệ cảnh báo sai (false positive); hiểu rõ quy trình giải quyết bài toán AI trong môi trường sản xuất thực tế.
-- **Triển khai:** Đóng gói mô hình thành dịch vụ API với FastAPI và Docker, đảm bảo độ trễ thấp và hoạt động ổn định trên luồng camera giám sát liên tục.
+### **Vietnamese Traffic Sign Detection (ZA Traffic 2020)** | [GitHub Repo](https://github.com/dohoangminh-vn/AIT3001.Group6.traffic.sign.detection)
+*PyTorch | YOLOv8s | Faster R-CNN v2 | OpenVINO | Hydra | Weights & Biases | Streamlit*
+- Đối sánh YOLOv8s và Faster R-CNN ResNet-50-FPN v2 trên 4,500 ảnh camera hành trình Việt Nam (7 lớp biển báo) với phép chia tách tuyến đường chống rò rỉ dữ liệu.
+- Áp dụng image tiling (`480 px`), lọc nhãn và tối ưu NMS giúp nâng YOLOv8s Test `mAP@0.5` từ `40.49%` lên **`79.76%`** (`84.47%` Val trên nhóm biển nhỏ `<1024 px²`); triển khai demo suy luận cục bộ bằng OpenVINO + Streamlit.
 
-### **Edge ADAS & Monocular Vision Pipeline**
-*Edge AI | ONNX Runtime | OpenCV | Sensor Fusion (IMU)*
-- **Mục tiêu:** Đo lường khoảng cách đến phương tiện phía trước và đưa ra cảnh báo va chạm sớm (FCW/TTC) trên thiết bị di động chỉ bằng camera thông thường.
-- **Thực hiện & Học được:** Nghiên cứu bóc tách mô hình thị giác Comma.ai OpenPilot (driving model ONNX) và HybridNets; phát triển thuật toán IPM (Inverse Perspective Mapping) kết hợp cảm biến gia tốc/con quay hồi chuyển (IMU) để tự động bù góc chúc/nghiêng của xe theo thời gian thực; thử nghiệm tối ưu hóa mô hình phục vụ suy luận trên phần cứng di động/edge.
+### **BTS Digital Twin — Novel View Synthesis (Viettel AI Race 2026)** | [GitHub Repo](https://github.com/dohoangminh-vn/VIETTEL_AI_RACE_Problem_1)
+*3D Gaussian Splatting | COLMAP | PyTorch | 3D Computer Vision*
+- Xây dựng pipeline tái dựng 3D trạm BTS từ 150–300 ảnh RGB drone + COLMAP sparse reconstruction và sinh ảnh tại góc nhìn mới (*Novel View Synthesis*).
+- Phân tích và tối ưu mô hình 3D Gaussian Splatting theo thang điểm tổng hợp LPIPS/SSIM/PSNR (Best Score `68.67`).
 
 ### **VN PlateAI — Vietnam License Plate Recognition System** | [GitHub Repo](https://github.com/dohoangminh-vn/BTL_AI_GROUP_5)
-*Microservices Architecture | Deep Learning | Vector Search*
-- **Mục tiêu:** Xây dựng hệ thống nhận diện biển số xe máy và ô tô Việt Nam hoàn chỉnh phục vụ giám sát giao thông thông minh.
-- **Thực hiện & Học được:** Huấn luyện mô hình YOLOv5 cho định vị biển số và OCR ký tự; xây dựng bộ lọc FrameTracker (IoU + Centroid) giúp giảm tới 90% số lần suy luận dư thừa với xe dừng/đỗ; tích hợp Qdrant Vector DB tìm kiếm tương đồng vector để hỗ trợ sửa lỗi đọc OCR.
-- **Kiến trúc hệ thống:** Triển khai theo kiến trúc microservices (FastAPI, Redis Queue, RQ Worker, PostgreSQL, MinIO, Docker) với độ trễ phản hồi 100-200ms.
+*YOLOv5 | OCR | Qdrant Vector DB | FastAPI | Redis | PostgreSQL | MinIO | Docker*
+- Xây dựng hệ thống nhận diện biển số xe máy & ô tô Việt Nam phục vụ kiểm soát phương tiện vào/ra theo thời gian thực.
+- Kết hợp FrameTracker (IoU + Centroid) giảm suy luận trùng lặp với xe dừng đỗ và Qdrant Vector DB gợi ý mờ sửa lỗi OCR; đóng gói 9 dịch vụ microservices bằng Docker Compose kèm giám sát Grafana.
 
-### **Micromouse Autonomous Simulator & Control** | [GitHub Repo](https://github.com/dohoangminh-vn/Micromouse)
-*Robotics | Algorithms | Embedded C++*
-- **Mục tiêu:** Mô phỏng và điều khiển robot tự hành tìm đường trong mê cung chưa biết trước địa hình.
-- **Thực hiện & Học được:** Cài đặt thuật toán Floodfill tối ưu hóa lộ trình di chuyển thời gian thực; lập trình vi điều khiển C++/Arduino để đồng bộ thuật toán với chuyển động cơ học của robot.
+### **SwingPilot — Standalone Flowpilot ADAS Vision Pipeline** | [GitHub Repo](https://github.com/dohoangminh-vn/swingpilot)
+*ONNX Runtime | OpenCV | NumPy | Edge AI*
+- Trích xuất độc lập pipeline thị giác từ mô hình `supercombo.onnx` (Flowpilot / Comma.ai Openpilot), loại bỏ hoàn toàn phụ thuộc CAN/Cereal/Android NDK.
+- Tái tạo trực quan hóa làn đường 3D, quỹ đạo lái và định vị/cảnh báo khoảng cách xe phía trước trên nền Python thuần (`numpy`, `opencv-python`, `onnxruntime`).
+
+### **THGNN-AML — Multi-Channel Money Laundering Detection** | [GitHub Repo](https://github.com/dohoangminh-vn/KP-PTDL_Group14)
+*PyTorch | Graph Neural Networks | Polars | LightGBM | FastAPI | Streamlit | Docker*
+- Xây dựng hệ thống Temporal Heterogeneous GNN phát hiện mạng lưới rửa tiền đa kênh trên IBM `HI-Small` (~5.08M cạnh) với đặc trưng nhân quả Polars không rò rỉ tương lai ($t' < t$) và CSR temporal sampler thuần PyTorch.
+- Đóng gói dịch vụ chấm điểm stateful bằng FastAPI (`<15ms`) cùng giao diện điều tra trực quan bằng Streamlit.
+
+### **XAUUSD Price Shock Mining & Early Detection** | [GitHub Repo](https://github.com/dohoangminh-vn/xauusd-shock-mining)
+*CRISP-DM | Time-Series | LightGBM | TreeSHAP | Statistical Testing*
+- Khai phá và phát hiện sớm biến động sốc giá vàng trên `6.82M` nến M1 quy đổi M15, thiết kế nhãn chống tự chứng minh, phân cụm hình thái shock, benchmark 5 cấp độ + TreeSHAP, kèm báo cáo LaTeX và demo tương tác.
 
 ---
 
-## 🎓 HỌC VẤN & HOẠT ĐỘNG XÃ HỘI (EDUCATION & COMMUNITY)
+## HỌC VẤN & HOẠT ĐỘNG CỘNG ĐỒNG (EDUCATION & COMMUNITY)
 
 ### **Trường Đại học Công nghệ – Đại học Quốc gia Hà Nội (VNU-UET)** | Hà Nội, Việt Nam
 **Cử nhân ngành Trí tuệ Nhân tạo (Lớp K69A-AI4)** | *2024 – Hiện tại*
 
 ### **Chương trình Học bổng & Lãnh đạo Trẻ Hyundai Jump School Vietnam (HJS07)**
 **Mentee & Tình nguyện viên Giáo dục (Thế hệ 7)** | *09/2026 – Hiện tại*
-- Tham gia chương trình do Tập đoàn Hyundai Motor phối hợp cùng ĐHQGHN tổ chức; rèn luyện kỹ năng mềm, tư duy phụng sự xã hội và nhận cố vấn định hướng nghề nghiệp từ các chuyên gia.
-- **Đóng góp cộng đồng:** Trực tiếp tham gia đồng hành, giảng dạy và hỗ trợ học sinh khiếm thính tại **Trường PTCS Dân lập Dạy trẻ Câm Điếc Hà Nội** (phường Thanh Xuân, Hà Nội).
+- Tham gia chương trình do Tập đoàn Hyundai Motor phối hợp cùng ĐHQGHN tổ chức; rèn luyện kỹ năng làm việc và nhận cố vấn định hướng nghề nghiệp từ chuyên gia.
+- Trực tiếp đồng hành, giảng dạy và hỗ trợ học sinh khiếm thính tại **Trường PTCS Dân lập Dạy trẻ Câm Điếc Hà Nội** (phường Thanh Xuân, Hà Nội).
 
 ---
 
-## 🛠 KỸ NĂNG KỸ THUẬT (TECHNICAL SKILLS)
+## KỸ NĂNG KỸ THUẬT (TECHNICAL SKILLS)
 
-- **Ngôn ngữ lập trình:** Python, C++, C, SQL, Bash Shell
-- **Xử lý ảnh & Thị giác máy tính:** OpenCV, PyTorch, YOLOv5/v8, ONNX Runtime, TensorRT, Qdrant Vector DB
-- **Hệ thống, Backend & Triển khai:** FastAPI, Docker & Docker Compose, Redis, Linux (Ubuntu), Git, GitHub Actions
+- **Ngôn ngữ lập trình:** Python, C++, C, TypeScript, SQL, Bash
+- **Computer Vision & AI/ML:** PyTorch, OpenCV, YOLOv5/v8, Faster R-CNN, 3D Gaussian Splatting, ONNX Runtime, OpenVINO, Scikit-learn, LightGBM, Polars
+- **Hệ thống, Backend & MLOps:** FastAPI, Docker & Docker Compose, Streamlit, Next.js, Qdrant, Redis, PostgreSQL, Weights & Biases, Hydra, Linux, Git & GitHub Actions
