@@ -15,7 +15,7 @@
   <p>
     <a href="mailto:24022399@vnu.edu.vn"><img src="https://img.shields.io/badge/Email-24022399%40vnu.edu.vn-DC2626?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
     <a href="https://www.linkedin.com/in/do-hoang-minh-uet/"><img src="https://img.shields.io/badge/LinkedIn-do--hoang--minh--uet-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-    <a href="https://www.kaggle.com/dom587316"><img src="https://img.shields.io/badge/Kaggle-dom587316-20BEFF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
+    <a href="https://www.kaggle.com/duahettienday"><img src="https://img.shields.io/badge/Kaggle-duahettienday-20BEFF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
     <a href="./CV_Do_Hoang_Minh.md"><img src="https://img.shields.io/badge/Resume-View_Full_CV-EA580C?style=flat-square&logo=readthedocs&logoColor=white" alt="View Full CV" /></a>
   </p>
 </div>

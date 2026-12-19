@@ -1,7 +1,7 @@
 # ĐỖ HOÀNG MINH
 **Sinh viên Trí tuệ Nhân tạo (K69A-AI4 — VNU-UET) | Computer Vision & Edge AI**
 
-Hà Nội, Việt Nam | [24022399@vnu.edu.vn](mailto:24022399@vnu.edu.vn) | [LinkedIn](https://www.linkedin.com/in/do-hoang-minh-uet/) | [GitHub](https://github.com/dohoangminh-vn) | [Kaggle](https://www.kaggle.com/dom587316)
+Hà Nội, Việt Nam | [24022399@vnu.edu.vn](mailto:24022399@vnu.edu.vn) | [LinkedIn](https://www.linkedin.com/in/do-hoang-minh-uet/) | [GitHub](https://github.com/dohoangminh-vn) | [Kaggle](https://www.kaggle.com/duahettienday)
 
 ---
 
